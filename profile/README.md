@@ -2,9 +2,22 @@
 
 Run AI on your computer and use it from your phone, laptop, browser or terminal, even when you’re away. [Pair your devices](https://www.olace.app/docs/pair-a-device) for free with a tap or QR code. The connection is end-to-end encrypted.
 
-[Olace Bridge](https://www.olace.app/docs/bridge) gives your editor and other apps access to local and paired models through one endpoint. It supports OpenAI Chat Completions, OpenAI Responses and Anthropic Messages.
+Olace works with your existing models in Ollama, LM Studio and llama.cpp, as well as GGUF files from Hugging Face. You can also [run Olace headless](https://www.olace.app/docs/headless) on a home server or rented GPU instance.
 
-[Download Olace](https://www.olace.app/download) · [Quickstart](https://www.olace.app/docs/quickstart) · [API examples](https://www.olace.app/docs/bridge#examples)
+[Download Olace](https://www.olace.app/download) · [Quickstart](https://www.olace.app/docs/quickstart)
+
+## Olace Bridge
+
+[Olace Bridge](https://www.olace.app/docs/bridge) gives your editor and other apps one endpoint for local and paired models. It’s free on every plan and supports OpenAI Chat Completions, OpenAI Responses and Anthropic Messages.
+
+Run these commands to turn on Bridge and list models across your devices.
+
+```sh
+olace bridge on
+curl http://127.0.0.1:5578/v1/models
+```
+
+[API examples](https://www.olace.app/docs/bridge#examples) · [Connect Claude Code or Codex CLI](https://www.olace.app/docs/bridge#claude-code-and-codex-cli)
 
 ## Public repositories
 
