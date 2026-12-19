@@ -25,6 +25,7 @@ The Olace apps are closed source. The encryption libraries below are the ones we
 
 | Repository | What you’ll find |
 |---|---|
+| [olace](https://github.com/Olace-app/olace) | Downloads, bug reports and discussions |
 | [olace-e2ee-go](https://github.com/Olace-app/olace-e2ee-go) | End-to-end encryption for device connections in the Olace daemon |
 | [olace-crypto-dart](https://github.com/Olace-app/olace-crypto-dart) | Encrypted backups, the PIN vault and recovery keys in the Olace app |
 | [transparency](https://github.com/Olace-app/transparency) | Our security white paper, what our servers store, the metrics catalog and test vectors |
