@@ -21,13 +21,13 @@ curl http://127.0.0.1:5578/v1/models
 
 ## Public repositories
 
-The Olace apps are closed source. The encryption libraries below are the ones we ship.
+These Olace repositories are open source, including the encryption libraries the apps ship with.
 
 | Repository | What you’ll find |
 |---|---|
 | [olace](https://github.com/Olace-app/olace) | Downloads, bug reports and discussions |
 | [olace-e2ee-go](https://github.com/Olace-app/olace-e2ee-go) | End-to-end encryption for device connections in the Olace daemon |
-| [olace-crypto-dart](https://github.com/Olace-app/olace-crypto-dart) | Encrypted backups, the PIN vault and recovery keys in the Olace app |
+| [olace-crypto-dart](https://github.com/Olace-app/olace-crypto-dart) | Encrypted sync, the PIN vault and recovery keys in the Olace app |
 | [transparency](https://github.com/Olace-app/transparency) | Our security white paper, what our servers store, the metrics catalog and test vectors |
 | [skills](https://github.com/Olace-app/skills) | Skills that let coding agents set up and use Olace |
 
